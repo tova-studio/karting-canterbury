@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-08T23:32:26.785Z",
+  "slug": "kartsportcanterbury",
+  "name": "Karting Canterbury",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Gyms & fitness studios",
+    "niche": "gyms & fitness studios",
+    "group": "Fitness & education"
+  },
+  "contact": {
+    "email": "secretary@kartsportcanterbury.co.nz",
+    "address": "Cnr. Carrs Rd & Wigram Rd. Halswell, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/107563189265798"
+  },
+  "about": {
+    "overview": "Welcome to the South Islands largest kart club. Racing at our Carrs Road location once a month whether you're 6 or 60!",
+    "tagline": "Kartsport Canterbury",
+    "services": [
+      "2026 MEETING DATES and FORMAT"
+    ]
+  },
+  "before": {
+    "url": "https://www.kartsportcanterbury.co.nz/",
+    "domain": "kartsportcanterbury.co.nz",
+    "score": 0,
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/karting-canterbury/",
+    "repoUrl": "https://github.com/tova-studio/karting-canterbury",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-08T23:32:26.785Z"
+  }
+}

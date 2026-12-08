@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en-NZ">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src * data: blob:; media-src data:; connect-src 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karting Canterbury | Kart Racing Club in Christchurch</title>
+<meta name="description" content="The South Island's largest kart club, racing once a month at Carrs Road, Halswell, Christchurch – whether you're 6 or 60. See the 2026 meeting dates and practice days.">
+<link rel="canonical" href="https://www.kartsportcanterbury.co.nz/">
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_NZ">
+<meta property="og:site_name" content="Karting Canterbury">
+<meta property="og:title" content="Karting Canterbury – Kart Racing Club in Christchurch">
+<meta property="og:description" content="The South Island's largest kart club. Racing at our Carrs Road location in Halswell, Christchurch once a month whether you're 6 or 60.">
+<meta property="og:url" content="https://www.kartsportcanterbury.co.nz/">
+<meta property="og:image" content="https://www.kartsportcanterbury.co.nz/assets/photo2.jpg">
+<meta property="og:image:alt" content="Karts racing through heavy spray on a wet track at a Karting Canterbury meeting">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsClub",
+  "name": "Karting Canterbury",
+  "alternateName": "Kartsport Canterbury",
+  "description": "Welcome to the South Island's largest kart club. Racing at our Carrs Road location once a month whether you're 6 or 60!",
+  "url": "https://www.kartsportcanterbury.co.nz/",
+  "logo": "https://www.kartsportcanterbury.co.nz/assets/logo.png",
+  "image": "https://www.kartsportcanterbury.co.nz/assets/photo2.jpg",
+  "email": "secretary@kartsportcanterbury.co.nz",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Cnr. Carrs Rd & Wigram Rd",
+    "addressLocality": "Halswell, Christchurch",
+    "postalCode": "8025",
+    "addressRegion": "Canterbury",
+    "addressCountry": "NZ"
+  },
+  "areaServed": "Christchurch",
+  "sameAs": ["https://www.facebook.com/107563189265798"],
+  "contactPoint": [
+    {"@type": "ContactPoint", "contactType": "Secretary", "email": "secretary@kartsportcanterbury.co.nz"},
+    {"@type": "ContactPoint", "contactType": "President", "email": "president@kartsportcanterbury.co.nz"}
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#111111;--coal:#1b1b1b;--steel:#303030;
+  --red:#1e674d;--red-d:#17503c;--yellow:#dbe5f5;
+  --cream:#f6f3ec;--paper:#ffffff;--text:#1d1d1d;--muted:#4f4f4f;--muted-d:#c9c9c9;
+  --serif:'Playfair Display',Georgia,'Times New Roman',serif;
+  --sans:Roboto,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  --wrap:1180px;--shadow:0 22px 44px -22px rgba(0,0,0,.5);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:1.0625rem;line-height:1.7;color:var(--text);background:var(--paper)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+p{margin:0 0 1rem}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:2px}
+.light :focus-visible{outline-color:var(--red)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--yellow);color:#111111;padding:.75rem 1rem;z-index:200;font-weight:700}
+.skip:focus{left:1rem;top:1rem}
+.wrap{width:min(100% - 2.5rem, var(--wrap));margin-inline:auto}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.75rem 1.6rem;border-radius:3px;font-family:var(--sans);font-weight:700;font-size:.88rem;letter-spacing:.09em;text-transform:uppercase;text-decoration:none;text-align:center;border:2px solid transparent;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s,transform .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red);color:#ffffff}
+.btn-red:hover{background:var(--red-d)}
+.btn-yellow{background:var(--yellow);color:#111111}
+.btn-yellow:hover{background:#ffffff}
+.btn-ghost{border-color:rgba(255,255,255,.8);color:#ffffff}
+.btn-ghost:hover{background:#ffffff;color:#111111}
+.btn-dark{background:#111111;color:#ffffff}
+.btn-dark:hover{background:var(--red)}
+.btn-sm{min-height:44px;padding:.5rem 1.1rem;font-size:.8rem}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(17,17,17,.97);border-bottom:3px solid var(--red);color:#ffffff}
+.header-inner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:76px}
+.brand{display:flex;align-items:center;min-height:44px}
+.brand img{width:210px}
+.site-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.15rem}
+.site-nav a{display:flex;align-items:center;min-height:44px;padding:0 .85rem;text-decoration:none;font-size:.8rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#ececec;transition:color .2s}
+.site-nav a:hover{color:var(--yellow)}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.nav-toggle{display:none;width:44px;height:44px;padding:0;background:transparent;border:1px solid #4a4a4a;border-radius:3px;color:#ffffff;cursor:pointer;align-items:center;justify-content:center}
+.nav-toggle .bars,.nav-toggle .bars::before,.nav-toggle .bars::after{display:block;width:20px;height:2px;background:#ffffff;position:relative;transition:transform .2s,background-color .2s}
+.nav-toggle .bars::before,.nav-toggle .bars::after{content:"";position:absolute;left:0}
+.nav-toggle .bars::before{top:-6px}
+.nav-toggle .bars::after{top:6px}
+.nav-toggle[aria-expanded="true"] .bars{background:transparent}
+.nav-toggle[aria-expanded="true"] .bars::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] .bars::after{transform:translateY(-6px) rotate(-45deg)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Hero */
+.hero{position:relative;color:#ffffff;background:#111111;isolation:isolate;overflow:hidden}
+.hero-media{position:absolute;inset:0;z-index:-2}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:35% 50%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.74) 45%,rgba(10,10,10,.25) 100%),linear-gradient(0deg,rgba(10,10,10,.75) 0%,rgba(10,10,10,0) 40%)}
+.hero-inner{min-height:clamp(560px,80vh,780px);display:flex;flex-direction:column;justify-content:center;padding-block:4.5rem 5rem}
+.eyebrow{display:flex;align-items:center;gap:.8rem;margin:0 0 1.1rem;font-size:.82rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--yellow)}
+.eyebrow::before{content:"";flex:0 0 2.5rem;height:2px;background:currentColor}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.5rem,7vw,5.4rem);line-height:1.03;margin:0;letter-spacing:-.005em}
+.h1-sub{display:block;margin-top:.9rem;font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(1.3rem,2.6vw,2rem);letter-spacing:0;color:var(--yellow);line-height:1.25}
+.lead{max-width:37rem;font-size:clamp(1.05rem,1.4vw,1.2rem);color:#f0f0f0;margin:1.5rem 0 2rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.75rem}
+.supported{margin:1.75rem 0 0;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#e2e2e2}
+.supported strong{color:var(--yellow)}
+.photo-credit{position:absolute;right:1.25rem;bottom:.75rem;margin:0;font-size:.72rem;letter-spacing:.06em;color:#d0d0d0}
+
+/* Facts strip */
+.facts{background:var(--coal);color:#ffffff;border-bottom:1px solid #2a2a2a}
+.facts ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.facts li{padding:1.6rem 1.25rem;border-left:1px solid #2e2e2e}
+.facts li:first-child{border-left:0}
+.facts strong{display:block;font-family:var(--serif);font-size:1.3rem;font-weight:600;color:var(--yellow);line-height:1.25}
+.facts span{display:block;font-size:.88rem;color:var(--muted-d);margin-top:.25rem;line-height:1.45}
+
+/* Sections */
+.section{padding-block:clamp(4rem,9vw,7rem)}
+.section-head{max-width:46rem;margin-bottom:3rem}
+.section-head.center{text-align:center;margin-inline:auto}
+.section-head.center .kicker{justify-content:center}
+.kicker{display:flex;align-items:center;gap:.8rem;margin:0 0 .9rem;font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+.kicker::before{content:"";flex:0 0 2.2rem;height:2px;background:currentColor}
+.dark .kicker,.contact .kicker{color:var(--yellow)}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.12;margin:0 0 1rem;letter-spacing:-.005em}
+h3{font-family:var(--serif);font-weight:600;font-size:clamp(1.25rem,2vw,1.5rem);line-height:1.28;margin:0 0 .6rem}
+.muted{color:var(--muted)}
+.dark{background:var(--coal);color:#ffffff}
+.dark .muted{color:var(--muted-d)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2.5rem,6vw,5.5rem);align-items:center}
+.framed{position:relative;margin:0 1.25rem 1.25rem 0}
+.framed::before{content:"";position:absolute;inset:1.25rem -1.25rem -1.25rem 1.25rem;border:2px solid var(--red);z-index:0}
+.framed img{position:relative;z-index:1;width:100%;box-shadow:var(--shadow)}
+.qa{border-left:3px solid var(--red);padding:.15rem 0 .15rem 1.25rem;margin-top:1.75rem}
+.qa p:last-child{margin-bottom:0}
+
+/* Calendar */
+.calendar{background:var(--cream)}
+.cal-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:start}
+.cal-card{background:#ffffff;border:1px solid #d8e0e4;box-shadow:0 24px 44px -30px rgba(0,0,0,.4)}
+.cal-card .card-head{background:var(--red);color:#ffffff;padding:1.5rem 1.75rem}
+.cal-card.practice .card-head{background:#111111;border-bottom:3px solid var(--yellow)}
+.cal-card .card-head h3{margin:0;color:#ffffff}
+.cal-card .card-head p{margin:.35rem 0 0;font-size:.92rem;color:#f1f1f1}
+.dates{list-style:none;margin:0;padding:.5rem 1.75rem 1.25rem}
+.dates li{display:grid;grid-template-columns:10rem 1fr;gap:1rem;padding:.8rem 0;border-bottom:1px solid #e4e9ec;align-items:baseline;line-height:1.45}
+.dates li:last-child{border-bottom:0}
+.dates time{font-weight:700;font-size:.93rem;color:#111111;font-variant-numeric:tabular-nums}
+.dates .event{color:#2b2b2b}
+.dates li.key time,.dates li.key .event{color:var(--red);font-weight:700}
+.cal-note{margin-top:2.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem;padding:1.5rem 1.75rem;background:#ffffff;border-left:4px solid var(--red)}
+.cal-note p{margin:0;max-width:40rem}
+
+/* Get started */
+.start-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-bottom:3.5rem}
+.doc{display:flex;flex-direction:column;justify-content:space-between;gap:1.25rem;min-height:150px;padding:1.5rem;background:#232323;border:1px solid #363636;border-top:3px solid var(--red);text-decoration:none;color:#ffffff;transition:border-color .2s,background-color .2s,transform .2s}
+.doc:hover{border-color:var(--yellow);background:#272727;transform:translateY(-2px)}
+.doc strong{font-family:var(--serif);font-size:1.2rem;font-weight:600;line-height:1.3}
+.doc span{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow)}
+.qa-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem 3rem}
+.dark .qa{border-left-color:var(--yellow)}
+.dark a:not(.btn):not(.doc){color:var(--yellow)}
+
+/* Sponsors */
+.sponsor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;max-width:960px;margin-inline:auto}
+.sponsor{margin:0;height:clamp(170px,20vw,230px);display:flex;align-items:center;justify-content:center;padding:1.75rem;background:#ffffff;border:1px solid #dce2e6;box-shadow:0 18px 36px -30px rgba(0,0,0,.45)}
+.sponsor img{width:auto;height:auto;max-width:100%;max-height:100%}
+.supporter{text-align:center;margin:0 auto 2.5rem;max-width:40rem}
+.supporter strong{color:var(--red)}
+
+/* Contact */
+.contact{background:var(--ink);color:#ffffff;border-top:3px solid var(--red)}
+.contact .section-head p{color:var(--muted-d)}
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.contact-card{background:#1c1c1c;border:1px solid #2e2e2e;padding:2rem}
+.contact-card h3{color:#ffffff}
+.contact-card p{color:var(--muted-d)}
+.contact-card p strong{color:#ffffff}
+.contact-card a:not(.btn){color:var(--yellow);overflow-wrap:anywhere;text-underline-offset:3px}
+.contact-card .label{display:block;font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#bdbdbd;margin-top:1rem}
+.contact-card .big{display:inline-flex;align-items:center;min-height:44px;font-size:1.05rem;font-weight:500}
+.contact-card address{font-style:normal;font-size:1.1rem;color:#ffffff;margin-bottom:1.25rem;line-height:1.6}
+.contact-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem}
+
+/* Footer */
+.site-footer{background:#0a0a0a;color:#bdbdbd;font-size:.95rem;padding-block:3.5rem 2rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2.5rem;padding-bottom:2.5rem;border-bottom:1px solid #262626}
+.footer-grid img{width:220px;margin-bottom:1.25rem}
+.site-footer h2{font-family:var(--sans);font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#ffffff;margin:0 0 1rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li a{display:inline-flex;align-items:center;min-height:44px;color:#d6d6d6;text-decoration:none;overflow-wrap:anywhere}
+.site-footer li a:hover{color:var(--yellow)}
+.site-footer address{font-style:normal}
+.footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;padding-top:1.5rem;font-size:.85rem;color:#a3a3a3}
+.footer-bottom p{margin:0}
+
+/* Responsive */
+@media (max-width:1020px){
+  .nav-toggle{display:inline-flex}
+  .header-inner{position:static}
+  .site-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#111111;border-bottom:3px solid var(--red);box-shadow:0 20px 30px -20px rgba(0,0,0,.8)}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0;width:min(100% - 2.5rem, var(--wrap));margin:0 auto;padding:.5rem 0 1.25rem}
+  .site-nav a{min-height:52px;padding:0 .25rem;border-bottom:1px solid #262626;font-size:.88rem}
+  .brand img{width:180px}
+}
+@media (max-width:900px){
+  .about-grid,.cal-grid,.qa-grid,.contact-grid{grid-template-columns:1fr}
+  .facts ul{grid-template-columns:repeat(2,1fr)}
+  .facts li:nth-child(3){border-left:0}
+  .facts li:nth-child(n+3){border-top:1px solid #2e2e2e}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-grid > div:first-child{grid-column:1 / -1}
+}
+@media (max-width:640px){
+  html{scroll-padding-top:76px}
+  .header-inner{min-height:66px}
+  .brand img{width:155px}
+  .hero-inner{min-height:0;justify-content:flex-start;padding-block:2.5rem 3.25rem}
+  .hero-media img{object-position:70% 50%}
+  .hero::after{background:linear-gradient(180deg,rgba(10,10,10,.72) 0%,rgba(10,10,10,.84) 60%,rgba(10,10,10,.9) 100%)}
+  .eyebrow{font-size:.75rem;letter-spacing:.18em}
+  .eyebrow::before{flex-basis:1.5rem}
+  .lead{margin:1.1rem 0 1.5rem}
+  .supported{margin-top:1.25rem;font-size:.72rem}
+  .photo-credit{right:.75rem;bottom:.5rem;font-size:.68rem}
+  .facts li{padding:1.1rem .9rem}
+  .facts strong{font-size:1.1rem}
+  .facts span{font-size:.82rem}
+  .sponsor-grid{grid-template-columns:1fr 1fr}
+  .sponsor{height:150px;padding:1.25rem}
+  .framed{margin:0 .75rem .75rem 0}
+  .framed::before{inset:.75rem -.75rem -.75rem .75rem}
+  .contact-card{padding:1.5rem}
+  .dates{padding:.25rem 1.25rem 1rem}
+  .dates li{grid-template-columns:7.5rem 1fr;gap:.75rem;padding:.7rem 0}
+  .dates time{font-size:.88rem}
+  .cal-card .card-head{padding:1.25rem}
+  .cal-note{padding:1.25rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-ctas .btn{flex:1 1 200px}
+}
+@media (max-width:380px){
+  .wrap,.site-nav ul{width:min(100% - 1.5rem, var(--wrap))}
+  .brand img{width:128px}
+  .header-inner{gap:.5rem}
+  .header-actions .btn-sm{padding:.5rem .8rem;letter-spacing:.06em}
+  .dates li{grid-template-columns:1fr;gap:0}
+  .sponsor-grid{grid-template-columns:1fr}
+  .cal-note .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"><style id="tova-look">:root{--serif:"Source Serif 4", Georgia, "Times New Roman", serif;--sans:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;--shadow:0 1px 2px rgba(15,23,42,.06), 0 6px 18px -8px rgba(15,23,42,.14)}h1,h2,h3{font-weight:600;letter-spacing:-.005em}a.btn,.btn,button,.button,[class*="btn-"]{border-radius:6px!important}[class*="card"],[class*="panel"],figure,.callout{border-radius:6px!important}</style></head>
+<body><div style="background:#1b2430;color:#fff;text-align:center;font:13px/1.4 system-ui,sans-serif;padding:8px 12px;position:relative;z-index:99999">Website concept prepared by <a href="https://tovadigital.co.nz/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Tova Digital</a> for Karting Canterbury. This is a preview, not a live website.</div>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Karting Canterbury – back to top">
+      <img src="assets/logo.png" width="4000" height="790" alt="Karting Canterbury logo">
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#dates">2026 Dates</a></li>
+        <li><a href="#get-started">Get Started</a></li>
+        <li><a href="#sponsors">Sponsors</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-red btn-sm" href="mailto:secretary@kartsportcanterbury.co.nz">Email us</a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+        <span class="bars" aria-hidden="true"></span><span class="sr-only">Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-media">
+      <img src="assets/photo2.jpg" width="1855" height="1237" fetchpriority="high" alt="Karts racing through heavy spray on a wet track at a Karting Canterbury meeting in Christchurch">
+    </div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Kart racing club · Christchurch</p>
+      <h1 id="hero-title">Karting Canterbury <span class="h1-sub">Kart racing in Christchurch, whether you're 6 or 60</span></h1>
+      <p class="lead">We're a kart racing club in Christchurch and the South Island's largest kart club. Experience the fun, rush and excitement at our Carrs Road track in Halswell, where we race once a month.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-yellow" href="mailto:secretary@kartsportcanterbury.co.nz">Email the club</a>
+        <a class="btn btn-ghost" href="#dates">2026 meeting dates</a>
+      </div>
+      <p class="supported">Proudly supported by <strong>Liquorland Wigram</strong></p>
+    </div>
+    <p class="photo-credit">Photo: Mad Angles Photography</p>
+  </section>
+
+  <div class="facts" role="region" aria-label="Club at a glance">
+    <ul class="wrap">
+      <li><strong>South Island's largest</strong><span>Kart club, based in Christchurch</span></li>
+      <li><strong>Once a month</strong><span>Race meetings at Carrs Road</span></li>
+      <li><strong>6 or 60</strong><span>Karting for young and old</span></li>
+      <li><strong>Halswell</strong><span>Cnr. Carrs Rd &amp; Wigram Rd</span></li>
+    </ul>
+  </div>
+
+  <section class="section light" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <figure class="framed">
+        <img src="assets/hero.png" width="1090" height="807" loading="lazy" alt="A young driver in a white helmet sitting in a kart on the grid at a Karting Canterbury meeting, with a second kart behind">
+      </figure>
+      <div>
+        <p class="kicker">About the club</p>
+        <h2 id="about-title">The South Island's largest kart club</h2>
+        <p>Karting Canterbury (Kartsport Canterbury) is home to kart racing in Christchurch. Our track is on the corner of Carrs Road and Wigram Road in Halswell, and that's where the club races once a month.</p>
+        <p class="muted">The 2026 season includes Club Champs, the Club Enduro, the Midweek Supercars Meet, the Memorial Meeting, the KSNZ Schools and Garden Cities events, Derby Day and the Christmas Meeting.</p>
+        <div class="qa">
+          <h3>Who can race at Karting Canterbury?</h3>
+          <p>Anyone can race with us, whether you're 6 or 60. Young drivers and experienced racers line up at the same Carrs Road track.</p>
+        </div>
+        <div class="qa">
+          <h3>How often does the club race?</h3>
+          <p>We hold a race meeting once a month. We also open the track for extra practice days on public holidays and in the school holidays.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section calendar light" id="dates" aria-labelledby="dates-title">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="kicker">Season calendar</p>
+        <h2 id="dates-title">2026 Meeting Dates and Format</h2>
+        <p class="muted">When are the 2026 race meetings and practice days? Here's the full club calendar for the year at our Carrs Road track in Halswell, Christchurch.</p>
+      </div>
+      <div class="cal-grid">
+        <article class="cal-card" aria-labelledby="meetings-title">
+          <div class="card-head">
+            <h3 id="meetings-title">When are the 2026 race meetings?</h3>
+            <p>Club meetings and format for the 2026 season</p>
+          </div>
+          <ul class="dates">
+            <li><time datetime="2026-02-14">14th / 15th February</time><span class="event">Club Champs</span></li>
+            <li><time datetime="2026-03-15">15th March</time><span class="event">Club Enduro</span></li>
+            <li><time datetime="2026-04-15">15th April</time><span class="event">Midweek Supercars Meet</span></li>
+            <li><time datetime="2026-05-24">24th May</time><span class="event">Club Day</span></li>
+            <li><time datetime="2026-06-28">28th June</time><span class="event">CIK format</span></li>
+            <li class="key"><time datetime="2026-07-10">10th / 11th July</time><span class="event">KSNZ Schools</span></li>
+            <li><time datetime="2026-07-19">19th July</time><span class="event">Memorial Meeting</span></li>
+            <li><time datetime="2026-08-09">9th August</time><span class="event">Reverse Track Club Day</span></li>
+            <li class="key"><time datetime="2026-09-26">26th / 27th September</time><span class="event">Garden Cities</span></li>
+            <li><time datetime="2026-10-18">18th October</time><span class="event">Club Day</span></li>
+            <li><time datetime="2026-11-08">8th November</time><span class="event">Derby Day</span></li>
+            <li><time datetime="2026-12-06">6th December</time><span class="event">Christmas Meeting</span></li>
+          </ul>
+        </article>
+        <article class="cal-card practice" aria-labelledby="practice-title">
+          <div class="card-head">
+            <h3 id="practice-title">When are the extra open practice days?</h3>
+            <p>Extra open practice days in 2026</p>
+          </div>
+          <ul class="dates">
+            <li><time datetime="2026-02-06">6th February</time><span class="event">Waitangi Day</span></li>
+            <li><time datetime="2026-04-06">6th April</time><span class="event">Easter Monday</span></li>
+            <li><time datetime="2026-04-14">14th April</time><span class="event">School holiday</span></li>
+            <li><time datetime="2026-04-27">27th April</time><span class="event">ANZAC Day</span></li>
+            <li><time datetime="2026-06-01">1st June</time><span class="event">King's Birthday</span></li>
+            <li><time datetime="2026-10-26">26th October</time><span class="event">Labour Day</span></li>
+            <li><time datetime="2026-11-13">13th November</time><span class="event">Canterbury Anniversary Day</span></li>
+          </ul>
+        </article>
+      </div>
+      <div class="cal-note">
+        <p><strong>Have a question about a meeting or practice day?</strong> Email the club secretary and we'll be glad to help.</p>
+        <a class="btn btn-dark" href="mailto:secretary@kartsportcanterbury.co.nz?subject=2026%20meeting%20dates">Email the secretary</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark" id="get-started" aria-labelledby="start-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Getting started</p>
+        <h2 id="start-title">How do I get started in karting?</h2>
+        <p class="muted">Getting started begins with the right paperwork. These are the club's key forms and documents. Choose one to email our secretary about it, and we'll point you in the right direction.</p>
+      </div>
+      <div class="start-grid">
+        <a class="doc" href="mailto:secretary@kartsportcanterbury.co.nz?subject=Karting%20New%20Zealand%20Registration"><strong>Karting New Zealand Registration</strong><span>Ask the secretary</span></a>
+        <a class="doc" href="mailto:secretary@kartsportcanterbury.co.nz?subject=Have%20a%20go%20%2F%20Indemnity%20form"><strong>Have a go / Indemnity form</strong><span>Ask the secretary</span></a>
+        <a class="doc" href="mailto:secretary@kartsportcanterbury.co.nz?subject=Membership%20Application"><strong>Membership Application</strong><span>Ask the secretary</span></a>
+        <a class="doc" href="mailto:secretary@kartsportcanterbury.co.nz?subject=Practice%20Registration"><strong>Practice Registration</strong><span>Ask the secretary</span></a>
+        <a class="doc" href="mailto:secretary@kartsportcanterbury.co.nz?subject=Karting%20Canterbury%20Constitution"><strong>Karting Canterbury Constitution</strong><span>Ask the secretary</span></a>
+      </div>
+      <div class="qa-grid">
+        <div class="qa">
+          <h3>Can I have a go before joining?</h3>
+          <p>The club has a "Have a go" / indemnity form for new drivers. Email <a href="mailto:secretary@kartsportcanterbury.co.nz">secretary@kartsportcanterbury.co.nz</a> to ask about having a go at the Carrs Road track.</p>
+        </div>
+        <div class="qa">
+          <h3>Does Karting Canterbury have club coaches?</h3>
+          <p>Yes. Karting Canterbury has club coaches. Email the secretary and ask to be put in touch with one.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I practise outside race meetings?</h3>
+          <p>Yes. Practice registration is one of the club's forms, and the track is open on the extra practice days in the <a href="#dates">2026 calendar</a>.</p>
+        </div>
+        <div class="qa">
+          <h3>How do I become a member?</h3>
+          <p>Ask the secretary for the Membership Application. You'll also need to register with Karting New Zealand before you race.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section light" id="sponsors" aria-labelledby="sponsors-title">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="kicker">Thank you</p>
+        <h2 id="sponsors-title">Our Sponsors</h2>
+      </div>
+      <p class="supporter">Karting Canterbury is <strong>proudly supported by Liquorland Wigram</strong> and by the sponsors below. Thank you for keeping karting in Canterbury on track.</p>
+      <div class="sponsor-grid">
+        <figure class="sponsor"><img src="assets/photo1.png" width="1906" height="1314" alt="Moa Brewing Co logo, a Karting Canterbury sponsor"></figure>
+        <figure class="sponsor"><img src="assets/photo4.png" width="1122" height="793" alt="Solar Solutions logo, a Karting Canterbury sponsor"></figure>
+        <figure class="sponsor"><img src="assets/photo3.png" width="1096" height="1055" alt="Logo of a Karting Canterbury sponsor: a gold HC monogram"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Contact us</p>
+        <h2 id="contact-title">Contact Karting Canterbury</h2>
+        <p>For memberships, practice, meeting dates or anything else, email the club. You'll find us on the corner of Carrs Road and Wigram Road in Halswell, Christchurch.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>How do I contact the club?</h3>
+          <p>The best way to reach the club is by email.</p>
+          <span class="label">Secretary</span>
+          <a class="big" href="mailto:secretary@kartsportcanterbury.co.nz">secretary@kartsportcanterbury.co.nz</a>
+          <span class="label">President</span>
+          <a class="big" href="mailto:president@kartsportcanterbury.co.nz">president@kartsportcanterbury.co.nz</a>
+          <div class="contact-cta"><a class="btn btn-red" href="mailto:secretary@kartsportcanterbury.co.nz">Email the secretary</a></div>
+        </div>
+        <div class="contact-card">
+          <h3>Where is the track?</h3>
+          <address>Karting Canterbury<br>Cnr. Carrs Rd &amp; Wigram Rd<br>Halswell, Christchurch 8025</address>
+          <a class="btn btn-yellow" href="https://www.google.com/maps/search/?api=1&amp;query=Cnr%20Carrs%20Rd%20%26%20Wigram%20Rd%2C%20Halswell%2C%20Christchurch" target="_blank" rel="noopener">Open in Google Maps</a>
+        </div>
+        <div class="contact-card">
+          <h3>When is the track open?</h3>
+          <p><strong>Opening hours:</strong> the club has no fixed weekly hours. We race once a month on the 2026 meeting dates and open the track on the extra practice days.</p>
+          <p>Email the secretary to check times for a particular day.</p>
+          <a class="btn btn-ghost" href="#dates">See the 2026 calendar</a>
+        </div>
+        <div class="contact-card">
+          <h3>Where can I follow the club?</h3>
+          <p>We post club news and meeting updates on Facebook.</p>
+          <a class="btn btn-ghost" href="https://www.facebook.com/107563189265798" target="_blank" rel="noopener">Karting Canterbury on Facebook</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/logo.png" width="4000" height="790" loading="lazy" alt="Karting Canterbury logo">
+        <p>The South Island's largest kart club, racing in Christchurch once a month, whether you're 6 or 60.</p>
+        <address>Cnr. Carrs Rd &amp; Wigram Rd, Halswell, Christchurch 8025</address>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="#about">About the club</a></li>
+          <li><a href="#dates">2026 meeting dates</a></li>
+          <li><a href="#get-started">Get started</a></li>
+          <li><a href="#sponsors">Our sponsors</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:secretary@kartsportcanterbury.co.nz">secretary@kartsportcanterbury.co.nz</a></li>
+          <li><a href="mailto:president@kartsportcanterbury.co.nz">president@kartsportcanterbury.co.nz</a></li>
+          <li><a href="https://www.facebook.com/107563189265798" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Karting Canterbury. All rights reserved.</p>
+      <p>Website by Tova Digital</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var toggle=document.querySelector('.nav-toggle');
+  var nav=document.getElementById('site-nav');
+  if(!toggle||!nav)return;
+  function setOpen(open){
+    toggle.setAttribute('aria-expanded',String(open));
+    nav.classList.toggle('open',open);
+  }
+  toggle.addEventListener('click',function(){
+    setOpen(toggle.getAttribute('aria-expanded')!=='true');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.closest('a'))setOpen(false);
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&nav.classList.contains('open')){setOpen(false);toggle.focus();}
+  });
+  window.addEventListener('resize',function(){
+    if(window.innerWidth>1020)setOpen(false);
+  });
+})();
+</script>
+</body>
+</html>
